@@ -34,7 +34,7 @@ services:
       #ND_SCANSCHEDULE: 0
       ND_IMAGECACHESIZE: 500MB
       ND_TRANSCODINGCACHESIZE: 500MB
-      ND_UILOGINBACKGROUNDURL:https://i.ytimg.com/vi/7Uu5hY4-Ssk/maxresdefault.jpg
+      ND_UILOGINBACKGROUNDURL: https://i.ytimg.com/vi/7Uu5hY4-Ssk/maxresdefault.jpg
 
     networks:
       - docker-network
